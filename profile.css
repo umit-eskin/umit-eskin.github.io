@@ -1,0 +1,87 @@
+/* Ümit Eskin */
+header .ue-menu{display:flex;gap:clamp(.6rem,2vw,1.9rem);align-items:center;justify-content:center}
+.ue-menu a{padding:.3rem .05rem;font-weight:500}
+.ue-menu a:hover,.ue-menu a:focus-visible{color:var(--accent);text-decoration:underline}
+.ue-hero .frame{grid-template-columns:minmax(0,1fr) 32%;gap:3%;padding-block:clamp(2rem,4.5vw,3.6rem)}
+.ue-hero .frame section{padding:0;max-width:100%;min-width:0}
+.ue-hero .art{opacity:.45;inset-inline-end:-6%;width:44%;top:50%;transform:translateY(-50%)}
+.ue-portrait{margin:0;position:relative;z-index:2;justify-self:center;border:1px solid #e0bd81;outline:1px solid #e0bd8190;outline-offset:6px;background:#103d43}
+.ue-portrait img{display:block;object-fit:cover;width:clamp(142px,17vw,200px);height:auto;aspect-ratio:4/5;color:white}
+.ue-hero .staff{gap:.75rem 1.35rem;align-items:center;margin-top:1.4rem}
+.ue-hero .staff a{font-size:1rem}
+.ue-hero .staff .ue-cta{padding:.63rem 1.1rem;background:#f4deb4;color:#133c40;border-radius:3px;text-decoration:none;font-weight:650}
+.ue-hero .staff .ue-cta:hover{background:#fff1d5}
+.ue-hero .staff a:focus-visible{outline-color:#ffdd9f}
+.ue-hero .staff a:hover{text-decoration-color:white}.ue-hero .frame .ue-quick a:hover{color:white}
+.ue-hero .ue-quick{margin-top:1.1rem;gap:.5rem 1.1rem;display:flex;flex-wrap:wrap}
+.ue-quick a{color:#d8ebe7;font-size:.9rem}
+.ue-hero h1{font-size:clamp(3.5rem,6vw,5.2rem)}
+.ue-hero h1:lang(ar){letter-spacing:0}
+.ue-main{padding:1.2rem 0 3rem}
+.ue-block{display:grid;grid-template-columns:minmax(170px,26%) minmax(0,1fr);gap:5%;padding:2.6rem 0;border-bottom:1px solid var(--fine)}
+.ue-block h2{font-size:clamp(1.65rem,3.2vw,2.2rem)}
+.ue-block h3{font:600 1.08rem/1.55 'Segoe UI',Arial,sans-serif;color:var(--ink);margin-bottom:.45rem}
+.ue-body{max-width:71ch;font:1.22rem/1.64 var(--serif)}
+.ue-body:lang(ar){font:1.09rem/1.97 Tahoma,Arial,sans-serif}
+.ue-body p+p{margin-top:1.05rem}
+.ue-block:last-child{border-bottom:0}
+.ue-records{list-style:none;margin:0;padding:0}
+.ue-records li{display:grid;grid-template-columns:4.4rem 1fr;padding:.86rem 0;border-bottom:1px solid var(--fine)}
+.ue-records li:first-child{padding-top:.23rem}
+.ue-records li:last-child{border-bottom:0;padding-bottom:0}
+.ue-records time{font:1.21rem/1.4 var(--serif);color:var(--red)}
+.ue-records a{display:block;margin-top:.32rem;font:1.13rem/1.55 var(--serif)}
+.ue-records a:lang(ar){font:1rem/1.8 Tahoma,Arial,sans-serif}
+.ue-tools{margin-top:1.3rem;display:flex;flex-wrap:wrap;gap:.75rem 1.35rem;align-items:center}
+.ue-tools button{border:1px solid var(--accent);background:white;border-radius:3px;padding:.5rem .85rem;color:var(--accent)}
+.ue-tools button:hover{background:var(--pale)}
+.ue-dir>div+div{margin-top:1.6rem}
+.ue-links{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem}
+.ue-links a{display:inline-block;padding:.22rem 0}
+.ue-links a:after{content:"↗";display:inline-block;font-size:.76em;margin-inline-start:.22em;color:#587e79}
+.ue-contact{background:var(--pale);padding:1.6rem;border-inline-start:3px solid var(--accent)}
+.ue-contact dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 1rem}
+.ue-contact dt{font-size:.93rem;color:var(--muted);font-weight:600;margin-bottom:.27rem}
+.ue-contact dd{margin:0;overflow-wrap:anywhere}
+.ue-contact .ue-address{grid-column:1/-1}
+.ue-contact address{font-style:normal;max-width:57ch}
+.ue-contact a[dir=ltr]{unicode-bidi:isolate}
+.ue-contact .solid{margin-top:1.35rem}
+.ue-contact small{display:block;margin-top:.3rem}
+footer a{overflow-wrap:anywhere}
+@media(max-width:930px){header .ue-menu{order:3;width:100%;justify-content:flex-start;border-top:1px solid var(--fine);padding-top:.35rem;gap:.55rem 1.45rem}header{gap:.55rem;padding-bottom:.7rem}.ue-block{display:block}.ue-block h2{margin-bottom:1.25rem}.ue-body{max-width:100%}.ue-hero .art{width:56%;inset-inline-end:-12%}.ue-hero .frame{grid-template-columns:minmax(0,1fr) 29%}.ue-hero .staff{gap:.7rem 1rem}}
+@media(max-width:640px){.ue-hero .frame{grid-template-columns:minmax(0,1fr) auto;column-gap:1rem;row-gap:.5rem;padding-block:1.9rem}.ue-hero .frame section{display:contents}.ue-hero .frame section>*{position:relative;z-index:1;grid-column:1/-1;min-width:0}
+.ue-hero .frame section .kicker{grid-column:1;grid-row:1;align-self:end;font-size:.8rem;letter-spacing:.03em}
+.ue-hero .frame section h1{grid-column:1;grid-row:2;align-self:start;font-size:clamp(1.95rem,8vw,3rem);margin:0;line-height:1.18}
+.ue-hero .frame section h1:lang(ar){font-size:clamp(1.7rem,7vw,2.65rem)}
+.ue-portrait{grid-column:2;grid-row:1/3;margin-inline-end:.45rem}
+.ue-portrait img{width:clamp(76px,22vw,110px)}
+.ue-hero .art{width:72%;top:19%;inset-inline-end:-19%;opacity:.19}
+.ue-hero .frame p{margin-top:.8rem;font-size:1.13rem}
+.ue-hero .staff{margin-top:.7rem}.ue-hero .staff a{font-size:.94rem}
+.ue-hero .ue-quick{margin-top:.4rem}.ue-block{padding:1.8rem 0}.ue-contact{padding:1.1rem}.ue-contact dl{grid-template-columns:1fr;gap:1rem}
+.ue-body{font-size:1.13rem}.ue-records li{grid-template-columns:3.3rem 1fr}
+header .ue-menu{gap:.35rem .95rem;justify-content:space-between}header .ue-menu a{font-size:.855rem}html[lang=ar] .ue-hero .frame section .kicker{letter-spacing:0}.ue-block h2{margin-bottom:.9rem}
+}
+@media print{.ue-hero{background:none}.ue-hero .frame{padding:.2cm 0 0;display:grid;grid-template-columns:1fr 3cm}.ue-hero .frame section{display:block}.ue-hero .frame section h1{font-size:24pt}.ue-hero .ue-portrait img{width:2.4cm}.ue-portrait{outline:0;border:none}.ue-main,.ue-block,.ue-contact{padding:.35cm 0}.ue-block{display:block}.ue-block h2{font-size:16pt;margin:.3cm 0}.ue-body,.ue-body:lang(ar),.ue-block, .ue-records a,.ue-records time,.ue-hero p{font-size:11pt!important;line-height:1.42}.ue-main h2,.ue-main h3{break-after:avoid}.ue-block li,.ue-dir>div,.ue-contact,.ue-body p{break-inside:avoid}.ue-hero .ue-quick,.ue-tools,.ue-hero .staff,header .ue-menu,.ue-contact .solid,header,footer,.ue-links a:after{display:none}.ue-contact{border:none}.ue-contact dl{grid-template-columns:1fr 1fr}.ue-block a{color:inherit}}
+
+:lang(zh-Hans){line-break:strict}
+html[lang=zh-Hans] body,[lang=zh-Hans] .variants section[lang=zh-Hans],section[lang=zh-Hans]{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+html[lang=zh-Hans] :is(h1,h2,h3,h4),section[lang=zh-Hans] h4{font-family:Georgia,"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif;line-height:1.5;letter-spacing:.01em}
+html[lang=zh-Hans] .sheet h1{font-size:clamp(1.65rem,3.25vw,2.55rem);line-height:1.45;text-wrap:pretty}
+html[lang=zh-Hans] :is(.summary,.blurb,.frame p,.variants p,.ue-lead p),section[lang=zh-Hans] p{line-height:1.95;letter-spacing:.012em}
+html[lang=zh-Hans] .grid h3{line-height:1.58}
+html[lang=zh-Hans] .kicker{letter-spacing:.12em}
+.ue-ot{display:grid;gap:.4rem;padding:.85rem 1.15rem;border-inline-start:3px solid #b88944;background:#f7f5ee;line-height:1.55;overflow-wrap:anywhere}
+.ue-ot span,.ue-lead h2{font-size:1rem;font-weight:600;color:var(--accent);letter-spacing:.06em}
+.ue-ot bdi{font:1.1rem/1.6 Georgia,serif}
+.ue-lead{margin:1.55rem 0 1rem}
+.ue-lead .summary{margin:.4rem 0 1rem;font-size:1.1rem}
+.ue-keys,.ue-ednote,.ue-language{font-size:.95rem;line-height:1.7;color:#4e605e}
+.ue-keys span{display:inline-block;margin-inline-end:.8rem;color:#075952}
+.ue-ednote{margin:1rem 0}
+.variants:has(section:nth-child(3)){grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr))}
+nav a[hreflang=zh-Hans]{white-space:nowrap}
+@media(max-width:540px){header nav:not(.ue-menu){gap:.25rem}header nav:not(.ue-menu) a{padding:.2rem .25rem}.sheet .variants:has(section:nth-child(3)){grid-template-columns:1fr}}
+ 
+.ue-jump{display:inline-block;color:var(--accent);font-weight:600;font-size:.94rem;margin-inline-end:1rem;margin-bottom:.4rem}.ue-zhabstract{background:#f4f7f5;border-block-start:2px solid var(--accent);padding:clamp(1rem,3vw,2rem);margin:1.8rem 0;scroll-margin-top:1.8rem}.ue-zhabstract h2{font-size:1.42rem;margin-top:0}.ue-zhabstract>p{line-height:1.95;font-size:1.055rem}.ue-abstract-link a{display:inline-block;color:var(--accent);font-size:.96rem;font-weight:600;margin-bottom:.9rem}html[lang=zh-Hans] .reader-choices{flex-wrap:wrap} html[lang=zh-Hans] .reader-choices button{white-space:nowrap}

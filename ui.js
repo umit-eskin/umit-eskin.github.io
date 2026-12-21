@@ -1,0 +1,95 @@
+(function(){
+const q=document.querySelector('.find')
+const works=Array.from(document.querySelectorAll('#results article'))
+const tags=Array.from(document.querySelectorAll('[data-tag]'))
+const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670]/g,'').replace(/ı/g,'i').replace(/[’‘ʿʾ–\-']/g,' ').replace(/\s+/g,' ').trim()
+let active='-1'
+if(q){
+ const filtered=()=>{
+   const terms=plain(q.value).split(' ');let n=0
+   for(const r of works){
+     const good=(active==='-1'||active===r.dataset.topic)&&terms.every(s=>plain(r.dataset.q).includes(s))
+     r.hidden=!good;if(good)n++
+   }
+   document.getElementById('count').textContent=n
+   document.querySelector('.empty').hidden=n>0
+ }
+ for(const e of tags)e.addEventListener('click',()=>{active=e.dataset.tag;tags.forEach(t=>t.setAttribute('aria-pressed',t===e?'true':'false'));filtered()})
+ q.addEventListener('input',filtered)
+ filtered()
+}
+const copy=document.getElementById('copy')
+if(copy)copy.onclick=async()=>{
+ const text=document.getElementById('citation')
+ let ok=false
+ try{await navigator.clipboard.writeText(text.textContent);ok=true}catch(e){const a=document.createRange();a.selectNodeContents(text);window.getSelection().removeAllRanges();window.getSelection().addRange(a);try{ok=document.execCommand('copy')}catch(e){}}
+ if(ok){const old=copy.textContent;copy.disabled=true;copy.textContent=copy.dataset.yes;setTimeout(()=>{copy.textContent=old;copy.disabled=false},1750)}
+}
+})();
+/* Each site's primary text remains on the page. The four alternative
+   languages work as an ordinary disclosure even with scripts disabled. */
+;(() => {
+  const lang = document.documentElement.lang
+  const label = {tr:'Özetler',en:'Summaries',ar:'الملخصات','zh-Hans':'其他语言'}[lang]
+  const keys = {tr:'Türkçe',en:'English',ar:'العربية',es:'Español','zh-Hans':'简体中文'}
+  const shortcuts = new Map()
+  document.querySelectorAll('details.translations[data-work]').forEach(el => {
+    const sections = [...el.querySelectorAll('.variants > section')]
+    if (sections.length !== 4) return
+    const box = document.createElement('div')
+    box.className = 'abstract-languages'
+    const row = document.createElement('div')
+    row.className = 'reader-choices'
+    row.setAttribute('role','group')
+    row.setAttribute('aria-label',label)
+    const caption = document.createElement('span')
+    caption.textContent = label
+    row.append(caption)
+    const panels = document.createElement('div')
+    panels.className = 'reader-panels'
+    const buttons = []
+    function show(index) {
+      sections.forEach((panel,i) => {
+        panel.hidden = i !== index
+        buttons[i].setAttribute('aria-expanded',String(i === index))
+      })
+      panels.hidden = index < 0
+    }
+    sections.forEach((panel,i) => {
+      panel.id ||= 'work-' + el.dataset.work + '-' + panel.lang
+      const button = document.createElement('button')
+      button.type = 'button'
+      button.id = 'choose-' + panel.id
+      button.setAttribute('aria-controls',panel.id)
+      button.textContent = keys[panel.lang]
+      button.lang = panel.lang
+      button.dir = panel.dir
+      button.addEventListener('click',() => {
+        const next = panel.hidden ? i : -1
+        show(next)
+        if (shortcuts.has(location.hash) && !el.dataset.catalog && location.hash !== '#' + panel.id) {
+          history.replaceState(null,'',next === -1 ? location.pathname + location.search : '#' + panel.id)
+        } else if (next === -1 && location.hash === '#' + panel.id) {
+          history.replaceState(null,'',location.pathname + location.search)
+        }
+      })
+      panel.setAttribute('aria-labelledby',button.id)
+      panel.setAttribute('role','region')
+      buttons.push(button)
+      row.append(button)
+      panels.append(panel)
+      if (!el.dataset.catalog) shortcuts.set('#'+panel.id,()=>{show(i);box.scrollIntoView({block:'start'})})
+    })
+    box.append(row,panels)
+    show(-1)
+    el.replaceWith(box)
+  })
+  function reveal() {
+    const open = shortcuts.get(location.hash)
+    if (open) open()
+  }
+  if (shortcuts.size) {
+    window.addEventListener('hashchange',reveal)
+    reveal()
+  }
+})()

@@ -1,0 +1,1 @@
+const printCV=document.getElementById("print-cv");if(printCV){printCV.hidden=false;printCV.addEventListener("click",()=>window.print())}document.querySelectorAll(".ue-portrait img").forEach(im=>{function hide(){im.parentElement.hidden=true}if(im.complete&&!im.naturalWidth)hide();else im.addEventListener("error",hide)})

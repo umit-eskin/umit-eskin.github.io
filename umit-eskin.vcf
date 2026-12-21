@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Eskin;Ümit;;Dr.;
+FN:Dr. Ümit Eskin
+ORG:İstanbul Üniversitesi;İlahiyat Fakültesi
+TITLE:Dr. Öğr. Üyesi
+TEL;TYPE=WORK,VOICE:+902125326015
+TEL;TYPE=WORK,VOICE:+902124400000
+NOTE:İlahiyat Fakültesi santral dahili 26705
+EMAIL;TYPE=INTERNET,WORK:umiteskin@istanbul.edu.tr
+EMAIL;TYPE=INTERNET:umiteskin@gmail.com
+ADR;TYPE=WORK:;;İskenderpaşa Mah. Kavalalı Sok. No. 1 A Blok;Fatih;
+ İstanbul;;Türkiye
+URL:https://umit-eskin.github.io/
+END:VCARD
