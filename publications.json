@@ -11,7 +11,16 @@
   "doi": null,
   "language": "tr",
   "source": "https://avesis.istanbul.edu.tr/publication/details/636707a1-a739-4dc2-bdd7-6079e2c25296/hz-peygamberin-islama-davet-mektuplari-ve-mukaddes-emanetler-dairesindeki-name-i-saadetler",
-  "archives": [],
+  "archives": [
+   {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25545297"
+   },
+   {
+    "name": "Internet Archive",
+    "url": "https://archive.org/details/eskin-2024-davet-mektuplari"
+   }
+  ],
   "titles": {
    "tr": "Hz. Peygamber’in İslam’a Davet Mektupları ve Mukaddes Emanetler Dairesi’ndeki Name-i Saadetler",
    "en": "The Prophet Muhammad’s Letters of Invitation to Islam and the Letters Preserved in the Chamber of Sacred Relics",
@@ -67,7 +76,16 @@
   "doi": null,
   "language": "tr",
   "source": "https://dergipark.org.tr/tr/pub/hvsad/article/2094220",
-  "archives": [],
+  "archives": [
+   {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25545374"
+   },
+   {
+    "name": "Internet Archive",
+    "url": "https://archive.org/details/ortakci-eskin-2023-abdullah-ebi-rebia"
+   }
+  ],
   "titles": {
    "tr": "Kureyş’in Habeşistan Elçiliğinden Hz. Peygamber’in Yemen Valiliğine: Abdullah b. Ebî Rebî‘a (ö. 35/656)",
    "en": "From the Quraysh’s Envoy to Abyssinia to the Prophetic Governorship of Yemen: ʿAbdallāh b. Abī Rabīʿa (d. 35/656)",
@@ -246,7 +264,16 @@
   "doi": null,
   "language": "tr",
   "source": "https://islamdusunceatlasi.org/valilik/7241",
-  "archives": [],
+  "archives": [
+   {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25545352"
+   },
+   {
+    "name": "Internet Archive",
+    "url": "https://archive.org/details/eskin-2022-valilik-islam-dusunce-atlasi"
+   }
+  ],
   "titles": {
    "tr": "Valilik",
    "en": "The Office of Provincial Governor",
@@ -301,7 +328,16 @@
   "doi": null,
   "language": "tr",
   "source": "https://tees.yesevi.edu.tr/madde-detay/nuzhetu-l-esrar-fi-feth-i-kal-a-i-sigetvar-feridun",
-  "archives": [],
+  "archives": [
+   {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25545378"
+   },
+   {
+    "name": "Internet Archive",
+    "url": "https://archive.org/details/eskin-2022-nuzhetul-esrar-sigetvar"
+   }
+  ],
   "titles": {
    "tr": "Nüzhetü’l-Esrâr fî-Feth-i Kal‘a-i Sigetvar (Ferîdûn)",
    "en": "Feridun Ahmed Bey’s Account of the Conquest of Szigetvár",
@@ -355,7 +391,16 @@
   "doi": null,
   "language": "tr",
   "source": "https://tees.yesevi.edu.tr/madde-detay/tarih-i-kaht-i-misir-tercumesi-kemali",
-  "archives": [],
+  "archives": [
+   {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25545431"
+   },
+   {
+    "name": "Internet Archive",
+    "url": "https://archive.org/details/eskin-2022-tarih-i-kaht-i-misir"
+   }
+  ],
   "titles": {
    "tr": "Târîh-i Kaht-ı Mısır Tercümesi (Kemâlî)",
    "en": "Kemâlî’s Ottoman Turkish Translation of the History of Famine in Egypt",
@@ -410,7 +455,16 @@
   "doi": null,
   "language": "tr",
   "source": "https://tees.yesevi.edu.tr/madde-detay/mecmau-t-tevarih-nasuh",
-  "archives": [],
+  "archives": [
+   {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25545279"
+   },
+   {
+    "name": "Internet Archive",
+    "url": "https://archive.org/details/eskin-2022-mecmaut-tevarih"
+   }
+  ],
   "titles": {
    "tr": "Mecmau’t-Tevârîh (Nasûh)",
    "en": "Matrakçı Nasuh’s Compendium of Histories",
@@ -2483,6 +2537,10 @@
    {
     "name": "Zenodo",
     "url": "https://zenodo.org/records/25456326"
+   },
+   {
+    "name": "Internet Archive",
+    "url": "https://archive.org/details/eskin-2024-emevi-halifeleri-ozet"
    }
   ],
   "titles": {
@@ -2542,6 +2600,10 @@
    {
     "name": "Zenodo",
     "url": "https://zenodo.org/records/25456349"
+   },
+   {
+    "name": "Internet Archive",
+    "url": "https://archive.org/details/eskin-2024-ummu-seleme-ozet"
    }
   ],
   "titles": {
