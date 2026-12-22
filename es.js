@@ -30,7 +30,7 @@ if(copy)copy.onclick=async()=>{
    languages work as an ordinary disclosure even with scripts disabled. */
 ;(() => {
   const lang = document.documentElement.lang
-  const label = {es:'Otros idiomas',tr:'Özetler',en:'Summaries',ar:'الملخصات','zh-Hans':'其他语言'}[lang]
+  const label = {es:'Otros idiomas',fr:'Autres langues',de:'Andere Sprachen',tr:'Özetler',en:'Summaries',ar:'الملخصات','zh-Hans':'其他语言'}[lang]
   const keys = {tr:'Türkçe',en:'English',ar:'العربية',es:'Español','zh-Hans':'简体中文'}
   const shortcuts = new Map()
   document.querySelectorAll('details.translations[data-work]').forEach(el => {
