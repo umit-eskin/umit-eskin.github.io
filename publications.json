@@ -1653,7 +1653,12 @@
   "doi": null,
   "language": "tr",
   "source": "https://dergipark.org.tr/tr/pub/insadergisi/article/1450654",
-  "archives": [],
+  "archives": [
+   {
+    "name": "Zenodo",
+    "url": "https://zenodo.org/records/25564985"
+   }
+  ],
   "titles": {
    "tr": "Mehmet Usluer, Basra: Kuruluşundan Emevîlerin Sonuna Kadar Toplumsal Yapı, Siyer Akademi, İstanbul, 2021, 303 s.",
    "en": "Review of Mehmet Usluer’s Basra: Social Structure from Its Foundation to the End of the Umayyad Era",
