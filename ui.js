@@ -93,3 +93,6 @@ if(copy)copy.onclick=async()=>{
     reveal()
   }
 })()
+
+/* Google Sites çerçevesinde dış bağlantılar yeni sekmede açılır. */
+if(window.top!==window.self)document.querySelectorAll('a[href^="http"]').forEach(a=>{if(a.host!==location.host){a.target="_blank";a.rel=(a.rel+" noopener").trim()}});
