@@ -1,0 +1,41 @@
+/* Kapak: Istahrî haritası, kitap ve şemse. Yazı tipleri SIL OFL. */
+@font-face{font-family:'EB Garamond';src:url(yazi/eb-garamond-latin-wght-normal.woff2) format('woff2');font-weight:400 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'EB Garamond';src:url(yazi/eb-garamond-latin-wght-italic.woff2) format('woff2');font-weight:400 800;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Cormorant Garamond';src:url(yazi/cormorant-garamond-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';src:url(yazi/source-sans-3-latin-wght-normal.woff2) format('woff2');font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'EB Garamond';src:url(yazi/eb-garamond-latin-ext-wght-normal.woff2) format('woff2');font-weight:400 800;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'EB Garamond';src:url(yazi/eb-garamond-latin-ext-wght-italic.woff2) format('woff2');font-weight:400 800;font-style:italic;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Cormorant Garamond';src:url(yazi/cormorant-garamond-latin-ext-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';src:url(yazi/source-sans-3-latin-ext-wght-normal.woff2) format('woff2');font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Amiri';src:url(yazi/amiri-arabic-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Amiri';src:url(yazi/amiri-arabic-700-normal.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+.kapak{position:relative;overflow:hidden;background:#e2cda3;color:#241710;container-type:inline-size;--kw:min(100cqw,1900px)}
+.kapak-resim img{display:block;width:100%;height:clamp(390px,36.5cqw,600px);object-fit:cover;object-position:center 45%}
+.kapak-yazi{position:absolute;inset-inline-start:19.4%;top:47%;transform:translateY(-50%);width:23.4%;font-family:'EB Garamond',Georgia,serif;line-height:1.3}
+.kapak-yazi>*{margin:0}
+.kapak-ust{font-style:italic;font-size:clamp(1.12rem,1.72cqw,1.9rem);color:#8a2a1e}
+.kapak .kapak-yazi h1{font:600 clamp(3rem,5cqw,5.7rem)/1 'Cormorant Garamond','EB Garamond',Georgia,serif;letter-spacing:0;margin:.06em 0 .2em -.04em;color:#241710;white-space:nowrap}
+.kapak-kurum{font-size:clamp(1.06rem,1.46cqw,1.6rem);color:#33231a;text-wrap:balance}
+.kapak-ayrac{display:block;width:min(100%,18.5rem);height:14px;margin:.95rem 0 .75rem}
+.kapak-kitap{font-size:clamp(1.06rem,1.5cqw,1.65rem);line-height:1.25;font-style:italic;text-wrap:balance}
+.kapak-kitap a{color:#241710;text-decoration-color:#b08a48}.kapak-kitap a:hover{color:#8a2a1e}
+.kapak .kapak-yayin{font-size:clamp(.98rem,1.2cqw,1.3rem);color:#59422d;margin-top:.12rem}
+[dir=rtl] .kapak-yazi{font-family:'Amiri','Traditional Arabic',serif;line-height:1.6}
+[dir=rtl] .kapak .kapak-yazi h1{font:700 clamp(2.7rem,4.3cqw,5rem)/1.45 'Amiri','Traditional Arabic',serif;margin:0}
+[dir=rtl] .kapak-ust,[dir=rtl] .kapak-kitap{font-style:normal}[dir=rtl] .kapak-ayrac{margin-block:.35rem}
+:lang(zh-Hans) .kapak-ust,:lang(zh-Hans) .kapak-kitap{font-style:normal}
+.tanit{width:min(1140px,91%);margin:auto;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1.3rem,3.4vw,2.8rem);align-items:center;padding:clamp(1.6rem,3.4vw,2.7rem) 0;border-bottom:1px solid #d9c79d}
+.tanit img{display:block;width:clamp(96px,12vw,148px);height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid #c9ab6b;padding:4px;background:#fffdf7}
+.tanit figure{margin:0}.tanit p{font:clamp(1.2rem,1.75vw,1.42rem)/1.55 'EB Garamond',Georgia,serif;max-width:46rem;text-wrap:pretty}
+.tanit-bag{display:flex;flex-wrap:wrap;gap:.5rem 1.35rem;align-items:center;margin-top:1rem}.tanit-bag+.tanit-bag{margin-top:.6rem;font-size:.94rem}
+.tanit .ue-cta{padding:.55rem 1.15rem;background:#2f4a78;color:#fff;text-decoration:none;border-radius:2px;font-weight:600}.tanit .ue-cta:hover{background:#241710;color:#fff}
+[dir=rtl] .tanit p{font-family:'Amiri','Traditional Arabic',serif;line-height:1.95}
+@media(max-width:899px){.kapak{display:flex;flex-direction:column-reverse;background:radial-gradient(ellipse 90% 80% at 45% 45%,#f3e6c7,transparent),linear-gradient(#dcc394,#e2cda3)}
+.kapak:before{content:"";position:absolute;width:min(74vw,400px);aspect-ratio:1;inset-inline-end:max(-37vw,-200px);top:1rem;background:url(semse.svg) center/contain no-repeat;opacity:.42}
+.kapak-yazi{position:relative;inset:auto;transform:none;width:auto;padding:1.9rem 4.5% 1.8rem}
+.kapak-resim img{height:auto;aspect-ratio:900/640;max-height:520px;object-position:center 40%;border-top:3px double #9b7430}
+.kapak-yazi>*{max-width:88%}}
+.tanit .ue-portrait{grid-area:auto;background:none;border:0;outline:0;margin:0}.tanit .ue-portrait img{aspect-ratio:4/5}
+.cerceve .kapak{display:none}
+@media(max-width:640px){.tanit{display:block;overflow:hidden}.tanit .ue-portrait{float:inline-end;margin:.2rem 0 .6rem;margin-inline-start:1.1rem}.tanit .ue-portrait img{width:104px}}
+@media print{.kapak-resim,.kapak:before{display:none}.kapak-yazi{position:static;transform:none;width:auto}}
