@@ -5,10 +5,15 @@ const tags=Array.from(document.querySelectorAll('[data-tag]'))
 const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670]/g,'').replace(/ı/g,'i').replace(/[’‘ʿʾ–\-']/g,' ').replace(/\s+/g,' ').trim()
 let active='-1'
 if(q){
+ /* Türe göre süzme: seçenekler listedeki türlerden çıkarılır */
+ const turler=new Map();works.forEach(r=>{const t=r.querySelector('.type')?.textContent.trim();if(t)turler.set(t,(turler.get(t)||0)+1)})
+ const [tumTur,turAdi]={tr:['Bütün türler','Yayın türü'],en:['All types','Publication type'],ar:['كل الأنواع','نوع المؤلَّف'],'zh-Hans':['全部类型','成果类型'],es:['Todos los tipos','Tipo de publicación'],fr:['Tous les types','Type de publication'],de:['Alle Arten','Publikationsart']}[document.documentElement.lang]||['All types','Publication type']
+ const tur=document.createElement('select');tur.className='tur';tur.setAttribute('aria-label',turAdi);tur.add(new Option(tumTur,''));[...turler].sort((a,b)=>b[1]-a[1]).forEach(([t,k])=>tur.add(new Option(t+' ('+k+')',t)))
+ const kutu=q.closest('label');const sar=document.createElement('div');sar.className='suz';kutu.before(sar);sar.append(tur,kutu)
  const filtered=()=>{
    const terms=plain(q.value).split(' ');let n=0
    for(const r of works){
-     const good=(active==='-1'||active===r.dataset.topic)&&terms.every(s=>plain(r.dataset.q).includes(s))
+     const good=(active==='-1'||active===r.dataset.topic)&&(!tur.value||r.querySelector('.type')?.textContent.trim()===tur.value)&&terms.every(s=>plain(r.dataset.q).includes(s))
      r.hidden=!good;if(good)n++
    }
    document.getElementById('count').textContent=n
@@ -16,6 +21,7 @@ if(q){
  }
  for(const e of tags)e.addEventListener('click',()=>{active=e.dataset.tag;tags.forEach(t=>t.setAttribute('aria-pressed',t===e?'true':'false'));filtered()})
  q.addEventListener('input',filtered)
+ tur.addEventListener('change',filtered)
  filtered()
 }
 const copy=document.getElementById('copy')

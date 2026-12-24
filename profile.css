@@ -160,6 +160,11 @@ html[lang=zh-Hans] .grid h3{font-size:1.32rem}
 .konu .paper-abstract,.soru .paper-abstract{border-top:0;padding-top:.6rem}.konu h1+.muted{font:italic 1.2rem/1.45 var(--serif)}html[lang=ar] .konu h1+.muted{font-style:normal}
 html[lang=zh-Hans] body,[lang=zh-Hans] .variants section[lang=zh-Hans],section[lang=zh-Hans]{font-family:"Source Sans 3","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
 html[lang=ar] .konu .eser p:not(.muted){font-size:1.2rem;line-height:1.8}html[lang=ar] .konu .paper-abstract{padding-top:1rem}html[lang=ar] .konu h3{line-height:1.6}
+:lang(de){font-feature-settings:'locl' 0}
+.erisim{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1.1rem;margin-top:.7rem;font-size:.97rem}.erisim .tagline{color:var(--muted);font-size:.91rem}.erisim a{font-weight:600}
+.suz{display:flex;flex-wrap:wrap;gap:.7rem}.tur{font:inherit;color:var(--ink);background:#fffdf8;border:1px solid #c9b27c;border-radius:2px;padding:.6rem .7rem;max-width:100%}.tur:focus-visible{outline:3px solid #9b7430;outline-offset:3px}
+.yok{list-style:none;margin:1.5rem 0;padding:0;font:1.25rem/1.6 var(--serif)}.yok li{padding:.7rem 0;border-bottom:1px solid var(--fine)}.yok a{margin-inline-start:.6rem;white-space:nowrap}
+@media(max-width:830px){.suz{width:100%}.tur{width:100%}}
 .cerceve body{background:#fff}
 @media(max-width:830px){.grid h3{font-size:1.36rem}.summary{font-size:1.28rem}}
 @media(max-width:640px){.ust{font-size:.8rem}.ust>div{padding:.4rem 0}.ust span{gap:.05rem .6rem}.sheet .kicker{font-size:1.05rem}.brand{font-size:1.55rem}.sheet h1{font-size:1.85rem}.cite,.ue-contact{padding:1.35rem 1.2rem}.blurb,.variants p,.reader-panels p,.cite #citation{font-size:1.12rem}.paper-abstract p.body-text{font-size:1.18rem}.ue-body{font-size:1.2rem}
