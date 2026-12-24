@@ -3151,5 +3151,256 @@
    "title": "里达战争中的哈尼法部落与穆赛利迈",
    "description": "先知穆罕默德去世后，阿拉伯半岛各地相继发生叛乱。报告考察阿布·伯克尔采取的应对措施，着重分析哈尼法部落（Banū Ḥanīfa）与穆斯林之间的战事，以及穆赛利迈（Musaylima al-Kadhdhāb）在部落中发挥的作用。"
   }
+ },
+ {
+  "id": 32,
+  "title": "Ödülle Ceza Arasında Abbâsî İhtilalinin Kurucu Kadroları ve Akıbetleri",
+  "author": [
+   "Ümit Eskin"
+  ],
+  "editor": [],
+  "year": 2026,
+  "publication": "Ravza Yayınları",
+  "doi": null,
+  "language": "tr",
+  "source": "https://avesis.istanbul.edu.tr/publication/details/3f1a884d-e6ba-49f5-a3ed-12d69a927e75/odulle-ceza-arasinda-abbasi-ihtilalinin-kurucu-kadrolari-ve-akibetleri",
+  "archives": [],
+  "titles": {
+   "tr": "Ödülle Ceza Arasında Abbâsî İhtilalinin Kurucu Kadroları ve Akıbetleri",
+   "en": "Between Reward and Punishment — The Organizers of the Abbasid Revolution and Their Fates",
+   "ar": "بين الثواب والعقاب، مؤسسو الثورة العباسية ومصائرهم",
+   "es": "Entre la recompensa y el castigo. El destino de los organizadores de la revolución abasí",
+   "zh": "奖惩之间——阿拔斯革命组织者的命运",
+   "fr": "Entre récompense et châtiment. Le destin des organisateurs de la révolution abbasside",
+   "de": "Zwischen Belohnung und Strafe. Das Schicksal der Organisatoren der abbasidischen Revolution"
+  },
+  "descriptions": {
+   "tr": "Abbâsîler iktidara geldikten sonra ihtilali örgütleyenlerin başına ne geldi? Ümit Eskin, hareketin kuruluşunda görev alanların akıbetlerini ödül ve ceza uygulamaları açısından inceliyor.",
+   "en": "What became of those who organized the Abbasid revolution once the dynasty took power? Ümit Eskin examines the rewards and punishments that shaped their subsequent careers.",
+   "ar": "ماذا كان مصير القائمين على تنظيم الثورة العباسية بعد وصول العباسيين إلى الحكم؟ يدرس الكتاب ما لقيه مؤسسو الحركة من ثواب وعقاب.",
+   "es": "¿Qué fue de los organizadores de la revolución abasí una vez que la dinastía llegó al poder? Ümit Eskin reconstruye el destino de quienes participaron en la fundación del movimiento a través de las recompensas y los castigos que recibieron.",
+   "zh": "阿拔斯王朝建立后，组织这场革命的人命运如何？Ümit Eskin 从新政权实施的奖惩措施入手，考察了参与创建这一运动的成员各自的际遇。",
+   "fr": "Que devinrent les organisateurs de la révolution abbasside une fois la dynastie au pouvoir ? Ümit Eskin retrace le destin de ceux qui participèrent à la fondation du mouvement à travers les récompenses et les châtiments qu’ils reçurent.",
+   "de": "Was wurde aus den Organisatoren der abbasidischen Revolution, nachdem die Dynastie an die Macht gekommen war? Ümit Eskin verfolgt das Schicksal derer, die an der Gründung der Bewegung beteiligt waren, anhand der Belohnungen und Strafen, die sie erhielten."
+  },
+  "pages": {
+   "tr": "ihtilal-kadrolari.html",
+   "en": "ihtilal-kadrolari-en.html",
+   "ar": "ihtilal-kadrolari-ar.html",
+   "zh": "ihtilal-kadrolari-zh.html",
+   "es": "ihtilal-kadrolari-es.html",
+   "fr": "ihtilal-kadrolari-fr.html",
+   "de": "ihtilal-kadrolari-de.html"
+  },
+  "landingPage": "https://umit-eskin.github.io/ihtilal-kadrolari",
+  "ris": "https://umit-eskin.github.io/ihtilal-kadrolari.ris",
+  "chineseSearchTerms": [
+   "阿拔斯革命",
+   "阿拔斯王朝",
+   "革命组织者",
+   "赏罚",
+   "伊斯兰政治史"
+  ],
+  "chineseGuide": {
+   "title": "赏罚之间——阿拔斯革命的组织者及其命运",
+   "description": "阿拔斯王朝建立后，当初组织革命的人经历了怎样的命运？Ümit Eskin 在这部专著中考察了这些人受到的奖赏与惩罚，以及赏罚如何影响他们此后的人生轨迹。"
+  }
+ },
+ {
+  "id": 34,
+  "title": "İslam’ın İlk Çağlarında Hediye ve Hediyeleşme: Hz. Peygamber Özelinde",
+  "author": [
+   "Ümit Eskin"
+  ],
+  "editor": [],
+  "year": 2021,
+  "publication": "Ravza Yayınları",
+  "doi": null,
+  "language": "tr",
+  "source": "https://avesis.istanbul.edu.tr/publication/details/d75151b4-641d-4160-99df-bd7af52cfb3e/islamin-ilk-caglarinda-hediye-ve-hediyelesme-hz-peygamber-ozelinde",
+  "archives": [],
+  "titles": {
+   "tr": "İslam’ın İlk Çağlarında Hediye ve Hediyeleşme: Hz. Peygamber Özelinde",
+   "en": "Gifts and Gift Exchange in Early Islam with a Focus on the Prophet Muhammad",
+   "ar": "الهدية والتهادي في صدر الإسلام من خلال سيرة النبي محمد ﷺ",
+   "es": "El regalo y su intercambio en los inicios del islam. El caso del profeta Muḥammad",
+   "zh": "伊斯兰教初期的礼物与馈赠习俗——以先知穆罕默德为例",
+   "fr": "Le cadeau et l’échange de cadeaux aux débuts de l’islam. Le cas du prophète Muḥammad",
+   "de": "Geschenk und Geschenkaustausch in der Frühzeit des Islams. Das Beispiel des Propheten Muḥammad"
+  },
+  "descriptions": {
+   "tr": "Ümit Eskin, İslâm’ın ilk yıllarında hediyeleşme âdetini Hz. Peygamber’in verdiği ve kabul ettiği hediyeler üzerinden ele alıyor.",
+   "en": "Ümit Eskin examines the practice of gift exchange in early Islam through gifts the Prophet Muhammad gave and received.",
+   "ar": "يدرس أوميت أسكين عادات التهادي في صدر الإسلام من خلال ما أهداه النبي ﷺ إلى غيره وما قبله من هدايا.",
+   "es": "Ümit Eskin estudia la costumbre de intercambiar regalos en los primeros tiempos del islam a partir de los presentes que el profeta Muḥammad ofreció y aceptó.",
+   "zh": "Ümit Eskin 通过考察先知穆罕默德赠出和收受的礼物，探讨伊斯兰教兴起之初的馈赠习俗。",
+   "fr": "Ümit Eskin étudie la coutume de l’échange de cadeaux aux premiers temps de l’islam à partir des présents que le prophète Muḥammad offrit et accepta.",
+   "de": "Ümit Eskin untersucht den Brauch des Schenkens in der Frühzeit des Islams anhand der Geschenke, die der Prophet Muḥammad machte und annahm."
+  },
+  "pages": {
+   "tr": "hediyelesme-kitap.html",
+   "en": "hediyelesme-kitap-en.html",
+   "ar": "hediyelesme-kitap-ar.html",
+   "zh": "hediyelesme-kitap-zh.html",
+   "es": "hediyelesme-kitap-es.html",
+   "fr": "hediyelesme-kitap-fr.html",
+   "de": "hediyelesme-kitap-de.html"
+  },
+  "landingPage": "https://umit-eskin.github.io/hediyelesme-kitap",
+  "ris": "https://umit-eskin.github.io/hediyelesme-kitap.ris",
+  "chineseSearchTerms": [
+   "早期伊斯兰史",
+   "先知穆罕默德",
+   "礼物交换",
+   "馈赠习俗",
+   "社会史"
+  ],
+  "chineseGuide": {
+   "title": "早期伊斯兰社会的礼物与馈赠习俗——以先知穆罕默德为中心",
+   "description": "Ümit Eskin 在这部专著中考察早期伊斯兰社会互赠礼物的习俗。书中既讨论先知穆罕默德赠予他人的礼物，也分析他接受的馈赠。"
+  }
+ },
+ {
+  "id": 33,
+  "title": "Şa‘bî ve İslâm Tarihi Rivayetleri",
+  "author": [
+   "Mustafa Erdemir"
+  ],
+  "editor": [
+   "Ümit Eskin"
+  ],
+  "year": 2024,
+  "publication": "Fecr Yayınları",
+  "doi": null,
+  "language": "tr",
+  "source": "https://avesis.istanbul.edu.tr/publication/details/f73d3c01-dfb6-4e46-a1fb-5d3f5e97e50f/shabi-and-narrations-of-islamic-history",
+  "archives": [],
+  "contributors": {
+   "editors": [
+    "Ümit Eskin"
+   ],
+   "authors": [
+    "Mustafa Erdemir"
+   ]
+  },
+  "titles": {
+   "tr": "Şa‘bî ve İslâm Tarihi Rivayetleri",
+   "en": "Al-Shaʿbī and His Accounts of Islamic History",
+   "ar": "الشعبي ومروياته في التاريخ الإسلامي",
+   "es": "Al-Shaʿbī y sus relatos sobre la historia del islam",
+   "zh": "沙阿比及其传述的伊斯兰史料",
+   "fr": "Al-Shaʿbī et ses récits sur l’histoire de l’islam",
+   "de": "Al-Shaʿbī und seine Überlieferungen zur islamischen Geschichte"
+  },
+  "descriptions": {
+   "tr": "Mustafa Erdemir’in kaleme aldığı, Ümit Eskin’in editörlüğünü üstlendiği kitap, Kûfeli muhaddis Şa‘bî’nin tarihî rivayetlerine odaklanıyor. Bu rivayetlerin ilk hicrî asrın siyasî ve toplumsal hayatına dair hangi bilgileri aktardığını araştırıyor.",
+   "en": "Written by Mustafa Erdemir and edited by Ümit Eskin, this book examines the historical accounts transmitted by the Kufan hadith scholar al-Shaʿbī. It asks what these reports reveal about political and social life in the first Islamic century.",
+   "ar": "يتناول مصطفى أردمير في هذا الكتاب الذي حرّره أوميت أسكين المرويات التاريخية للمحدّث الكوفي عامر الشعبي، ويبحث ما تكشفه عن الحياة السياسية والاجتماعية في القرن الهجري الأول.",
+   "es": "En este libro, escrito por Mustafa Erdemir y editado por Ümit Eskin, se estudian los relatos históricos transmitidos por al-Shaʿbī, especialista en hadices de Kufa. El autor indaga qué revelan estos testimonios sobre la vida política y social del primer siglo de la hégira.",
+   "zh": "本书由 Mustafa Erdemir 撰写、Ümit Eskin 主编，聚焦库法圣训学家沙阿比传述的历史记载，探讨这些记载为了解伊斯兰历第一个世纪的政治和社会生活提供了哪些信息。",
+   "fr": "Ce livre, écrit par Mustafa Erdemir et édité par Ümit Eskin, étudie les récits historiques transmis par al-Shaʿbī, spécialiste du hadith de Koufa. L’auteur cherche ce que ces témoignages révèlent de la vie politique et sociale du premier siècle de l’hégire.",
+   "de": "Das von Mustafa Erdemir verfasste und von Ümit Eskin herausgegebene Buch behandelt die historischen Überlieferungen des Hadithgelehrten al-Shaʿbī aus Kufa. Der Autor fragt, was diese Berichte über das politische und gesellschaftliche Leben im ersten Jahrhundert der Hidschra aussagen."
+  },
+  "pages": {
+   "tr": "sabi.html",
+   "en": "sabi-en.html",
+   "ar": "sabi-ar.html",
+   "zh": "sabi-zh.html",
+   "es": "sabi-es.html",
+   "fr": "sabi-fr.html",
+   "de": "sabi-de.html"
+  },
+  "landingPage": "https://umit-eskin.github.io/sabi",
+  "ris": "https://umit-eskin.github.io/sabi.ris",
+  "chineseSearchTerms": [
+   "沙阿比",
+   "库法",
+   "圣训学",
+   "历史传述",
+   "伊斯兰历一世纪",
+   "社会史"
+  ],
+  "chineseGuide": {
+   "title": "沙阿比及其传述的伊斯兰历史",
+   "description": "本书由 Mustafa Erdemir 撰写，Ümit Eskin 担任编辑。作者以库法圣训学家沙阿比（al-Shaʿbī）传述的史事为中心，探讨这些记载为了解伊斯兰历一世纪的政治与社会生活提供了哪些线索。"
+  }
+ },
+ {
+  "id": 35,
+  "title": "Hicrî Birinci Asırda İslâmî İlimler I-II",
+  "author": [],
+  "editor": [
+   "Hidayet Aydar",
+   "Ziyad Alrawashdeh",
+   "Elif Gül Gökhan",
+   "Sultan Ümmügülsüm Gündüzalp",
+   "Ülfer Karabulut",
+   "Ümit Eskin",
+   "Yasemin Çelikhası",
+   "Khadeejeh Alrawashdeh"
+  ],
+  "year": 2020,
+  "publication": "Ensar Neşriyat",
+  "doi": null,
+  "language": "tr",
+  "source": "https://avesis.istanbul.edu.tr/publication/details/a8b6b915-cd1a-450b-8040-bf536604c154/hicri-birinci-asirda-islami-ilimler-i-ii",
+  "archives": [],
+  "contributors": {
+   "editors": [
+    "Hidayet Aydar",
+    "Ziyad Alrawashdeh",
+    "Elif Gül Gökhan",
+    "Sultan Ümmügülsüm Gündüzalp",
+    "Ülfer Karabulut",
+    "Ümit Eskin",
+    "Yasemin Çelikhası",
+    "Khadeejeh Alrawashdeh"
+   ],
+   "authors": []
+  },
+  "titles": {
+   "tr": "Hicrî Birinci Asırda İslâmî İlimler I-II",
+   "en": "Islamic Sciences in the First Hijri Century, Volumes I–II",
+   "ar": "العلوم الإسلامية في القرن الهجري الأول، الجزءان الأول والثاني",
+   "es": "Las ciencias islámicas en el primer siglo de la hégira, volúmenes I y II",
+   "zh": "伊斯兰历第一个世纪的伊斯兰学术（第一、二卷）",
+   "fr": "Les sciences islamiques au premier siècle de l’hégire, volumes I et II",
+   "de": "Die islamischen Wissenschaften im ersten Jahrhundert der Hidschra, Band I und II"
+  },
+  "descriptions": {
+   "tr": "Ümit Eskin’in editörleri arasında yer aldığı derlemenin ilk cildi Kur’an ilimleri ve tefsire ayrıldı. İkinci ciltte hicrî birinci asırda hadis, İslâm hukuku, kelâm, mezhepler tarihi, Arap dili ve siyer alanlarındaki gelişmeler ele alınıyor.",
+   "en": "Ümit Eskin co-edited this two-volume collection. The first volume covers Qur’anic studies and exegesis. The second explores hadith, law, theology, religious movements, Arabic and the Prophet’s biography in the first century AH.",
+   "ar": "شارك أوميت أسكين في تحرير هذا الكتاب بجزأيه. يتناول الأول علوم القرآن والتفسير، ويبحث الثاني في الحديث والفقه والكلام وتاريخ المذاهب واللغة العربية والسيرة في القرن الهجري الأول.",
+   "es": "El primer volumen de esta obra colectiva, de la que Ümit Eskin es coeditor, está dedicado a las ciencias coránicas y a la exégesis del Corán. El segundo aborda la evolución de los estudios del hadiz, el derecho islámico, la teología, la historia de las corrientes religiosas, la lengua árabe y la biografía del Profeta durante el primer siglo de la hégira.",
+   "zh": "Ümit Eskin 是这部两卷本文集的编者之一。第一卷专论《古兰经》研究与经注学，第二卷考察伊斯兰历第一个世纪圣训学、伊斯兰法学、教义学、教派史、阿拉伯语研究和先知传记等领域的发展。",
+   "fr": "Le premier volume de cet ouvrage collectif, dont Ümit Eskin est l’un des éditeurs, est consacré aux sciences coraniques et à l’exégèse du Coran. Le second traite de l’évolution des études du hadith, du droit islamique, de la théologie, de l’histoire des courants religieux, de la langue arabe et de la biographie du Prophète au premier siècle de l’hégire.",
+   "de": "Der erste Band dieses Sammelwerks, zu dessen Herausgebern Ümit Eskin gehört, ist den Koranwissenschaften und der Koranexegese gewidmet. Der zweite behandelt die Entwicklung der Hadithwissenschaft, des islamischen Rechts, der Theologie, der Geschichte der Glaubensrichtungen, der arabischen Sprache und der Prophetenbiografie im ersten Jahrhundert der Hidschra."
+  },
+  "pages": {
+   "tr": "hicri-birinci-asir.html",
+   "en": "hicri-birinci-asir-en.html",
+   "ar": "hicri-birinci-asir-ar.html",
+   "zh": "hicri-birinci-asir-zh.html",
+   "es": "hicri-birinci-asir-es.html",
+   "fr": "hicri-birinci-asir-fr.html",
+   "de": "hicri-birinci-asir-de.html"
+  },
+  "landingPage": "https://umit-eskin.github.io/hicri-birinci-asir",
+  "ris": "https://umit-eskin.github.io/hicri-birinci-asir.ris",
+  "chineseSearchTerms": [
+   "伊斯兰历一世纪",
+   "古兰经研究",
+   "经注学",
+   "圣训学",
+   "伊斯兰法学",
+   "教义学",
+   "教派史",
+   "阿拉伯语",
+   "先知传记"
+  ],
+  "chineseGuide": {
+   "title": "伊斯兰历一世纪的伊斯兰学术（第一、二卷）",
+   "description": "这套两卷本论文集由 Ümit Eskin 与另外七位编辑共同编纂。第一卷专论《古兰经》研究与经注学。第二卷探讨伊斯兰历一世纪圣训学、伊斯兰法学、教义学、教派史、阿拉伯语和先知传记等领域的发展。"
+  }
  }
 ]
