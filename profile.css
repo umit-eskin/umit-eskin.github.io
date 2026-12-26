@@ -190,6 +190,8 @@ html[lang=ar] .sheet .eser-tanitim h2{font:700 1.75rem/1.5 'Amiri',serif}
 @media(max-width:830px){.eser-kapak{padding-top:calc(min(34vw,200px) + 1.4rem)}.eser-kapak>*{max-width:100%}
 .eser-kapak:before,[dir=rtl] .eser-kapak:before{inset:0 0 auto;width:100%;height:min(34vw,200px);background-position:50% 30%;border-bottom:1px solid #b8944e;-webkit-mask-image:none;mask-image:none}.eser-tanitim p{font-size:1.18rem}}
 @media print{.eser-kapak{background:none;border:0;padding:0;margin:0}.eser-kapak:before{display:none}}
+.sheet .kapak-metin{margin:1.35rem 0 0}.kapak-metin .solid{line-height:1.45}
+@media print{.kapak-metin{display:none}}
 .cerceve .eser-kapak:before{display:none}
 .eser-kapak .kitap-resim{position:absolute;inset-inline-end:max(4.5vw,calc(50vw - 570px));top:50%;transform:translateY(-50%);height:min(82%,17rem);width:auto;max-width:none;box-shadow:0 10px 26px #3a251366}.eser-kapak.kitapli{min-height:20.5rem}
 @media(max-width:830px){.eser-kapak.kitapli{min-height:0}.eser-kapak .kitap-resim{top:1.1rem;transform:none;height:calc(min(34vw,200px) + 1.6rem);inset-inline-end:4.5%}.eser-kapak.kitapli .row{padding-inline-end:6.5rem}}
