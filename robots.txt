@@ -35,3 +35,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://umit-eskin.github.io/sitemap.xml
+Sitemap: https://umit-eskin.github.io/site-haritasi.txt
