@@ -479,3 +479,13 @@ https://umit-eskin.github.io/name-i-saadetler-ar-metin
 https://umit-eskin.github.io/dehlek-ar-metin
 https://umit-eskin.github.io/emevi-stratejisi-ar-metin
 https://umit-eskin.github.io/abdullah-ebi-rebia-ar-metin
+https://umit-eskin.github.io/english-full-texts
+https://umit-eskin.github.io/emevi-stratejisi-en-metin
+https://umit-eskin.github.io/ahitler-en-metin
+https://umit-eskin.github.io/yemen-rebia-en-metin
+https://umit-eskin.github.io/bukeyr-mahan-en-metin
+https://umit-eskin.github.io/memun-en-metin
+https://umit-eskin.github.io/name-i-saadetler-en-metin
+https://umit-eskin.github.io/dehlek-en-metin
+https://umit-eskin.github.io/abdullah-ebi-rebia-en-metin
+https://umit-eskin.github.io/taberistan-en-metin
