@@ -1,0 +1,11 @@
+/* yanyana.css'in İngilizce (soldan sağa) sayfalar için karşılığı */
+html[lang=en] :is(.yy .bilgi,.sr .a,.duz p,.duz li,.metinler p){font-family:'EB Garamond',Amiri,serif;line-height:1.62}
+html[lang=en] .yy .bilgi{font-size:1.16rem}html[lang=en] .sr .a{font-size:1.2rem;hyphens:none}
+html[lang=en] .ic summary,html[lang=en] .ic li a,html[lang=en] .ger{font-family:'EB Garamond',serif}html[lang=en] .ic li a{font-size:1.08rem;line-height:1.5}
+html[lang=en] .gor button{font:600 .95rem/1.4 'Source Sans 3',sans-serif}
+html[lang=en] :is(.sr h2.a,.duz h2,.metinler h2){font-family:'EB Garamond',serif;line-height:1.35}html[lang=en] .sr h3.a{font-family:'EB Garamond',serif;font-size:1.32rem;line-height:1.4}
+html[lang=en] .sr h2.a{font-size:1.6rem}html[lang=en] .metinler h2{font-size:1.38rem}
+html[lang=en] .dr .a,html[lang=en] .kr .a{font-size:1.04rem;line-height:1.55;padding-inline-end:clamp(1rem,2vw,1.9rem)}html[lang=en] .dr .o{padding-inline-start:clamp(1rem,2vw,1.9rem);padding-right:0}html[lang=en] .tek .o{padding-inline-start:0!important;text-align:start}
+html[lang=en] .kr:not(.tek) .a{padding-inline-end:0}html[lang=en] .duz p,html[lang=en] .duz li{font-size:1.12rem}
+html[lang=en] #kutu button{float:right}.arb{font-family:Amiri,serif;font-size:1.06em}
+@media(max-width:760px){html[lang=en] .sr .a{font-size:1.18rem}html[lang=en] .dr .a,html[lang=en] .kr .a{padding-inline-end:0}html[lang=en] .dr.tek .o,html[lang=en] .kr.tek .o{border:0}}
